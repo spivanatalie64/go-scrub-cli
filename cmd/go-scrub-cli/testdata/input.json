@@ -1,0 +1,11 @@
+{
+  "name": "alice",
+  "profile": {
+    "email": "alice@example.com",
+    "token": "abc-123",
+    "nested": {
+      "id": "inner"
+    }
+  },
+  "roles": ["admin", "user"]
+}
