@@ -1,0 +1,1 @@
+{"name":"alice","profile":{"email":"alice@example.com","nested":{"id":"inner"},"token":"********"},"roles":["admin","user"]}
